@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EJIME - Every Jam Is My Expression</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* EJIME Vibrant Purple Theme Overrides */
+        :root {
+            --ejime-purple: #9B59B6;
+            --ejime-glow: 0 0 20px rgba(155, 89, 182, 0.4);
+        }
+
+        body { background-color: #0a0a0a; }
+
+        .album-title {
+            color: var(--ejime-purple);
+            text-shadow: var(--ejime-glow);
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+
+        #continue-btn {
+            background: var(--ejime-purple);
+            box-shadow: var(--ejime-glow);
+            transition: transform 0.3s ease;
+        }
+
+        #continue-btn:hover {
+            transform: scale(1.05);
+            background: #af70ca;
+        }
+
+        .write-up p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+            color: #e0e0e0;
+        }
+        
+        .portal-cover {
+            border: 2px solid var(--ejime-purple);
+            box-shadow: var(--ejime-glow);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="portal-container">
+        
+        <div class="portal-visual">
+            <img src="images/cover.jpg.jpeg" alt="EJIME Album Cover" class="portal-cover">
+        </div>
+
+        <div class="portal-content">
+            <h1 class="album-title">EJIME</h1>
+            <p style="color: #9B59B6; font-weight: bold; margin-bottom: 20px; letter-spacing: 1px;">
+                EVERY JAM IS MY EXPRESSION
+            </p>
+            
+            <div class="write-up">
+                <p>The evolution is complete.</p>
+                
+                <p>After mastering the timeless sounds of Highlife with <strong>IYAMAH</strong> and conquering the pulse of the current wave with <strong>SKI SKI</strong>, the vision now turns inward.</p>
+                
+                <p>This journey is amplified by the presence of true heavyweights; featuring the undeniable synergy of <strong>Joskid</strong> and the sharp, lyrical depth of <strong>Chief Cy</strong>, the project bridges the gap between raw street energy and seasoned musical mastery.</p>
+
+                <p><strong>EJIME</strong> isn't just an album; it’s a raw, unfiltered look into the soul of an artist who refuses to be boxed in.</p>
+                
+                <p>In a world of noise, <strong>EJIME</strong> stands as a testament to individuality. Every rhythm is a deliberate stroke on a vibrant canvas, heritage meeting the future, purple, and unapologetic.</p>
+                
+                <p>From the courts of the streets to the global stage, this project proves that when you play from the heart, the whole world listens.</p>
+            </div>
+            
+            <a href="library.html" id="continue-btn">PLAY EJIME</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
